@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+	<title>Q3 Drill 1</title>
+
+	 <style>
+    body {
+      background-image: url(https://i.pinimg.com/736x/40/23/3c/40233ccc850b8ae8ff3fd9558d1c6397.jpg);
+      background-size: cover;
+      backdrop-filter: 5px;
+      margin: 5px;
+    }
+    </style>
+
+</head>
+<body>
+	<div class="container">
+	
+	<h1>Basic Calculator 🧮🔢⭐</h1>
+	<p id="para1"> ✨⬇ Click the button to display the sum of two numbers. ✨</p>
+	
+
+	<script>
+		let a = 6; //any number data from 1 to 10
+		let b = 7; //any decimal number from 1 to 10
+		let prod = a + b; /*use an operator to get the sum 
+							of a and b and display output
+							once the button below is clicked
+						  */
+
+	</script>
+
+	<button type="button" onclick="document.getElementById('display').innerHTML='<kbd>' + prod + '</kbd>' ">Display</button>
+
+	<br><br><br>
+
+	<p id="display"></p> <!--displays outside the div for the border to touch kbd-->
+
+	</div>
+</body>
+</html>
